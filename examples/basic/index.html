@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editorial Minimalism · Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    @import "tailwindcss";
+    @import "../../index.css";
+  </style>
+</head>
+<body>
+  <nav class="glass-nav sticky top-0 z-50">
+    <div class="layout-shell flex items-center justify-between h-14">
+      <span class="font-display text-sm font-semibold tracking-tight">EM</span>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#" class="text-neutral-600 hover:text-neutral-900 dark:text-text-secondary dark:hover:text-text-primary">Articles</a>
+        <a href="#" class="text-neutral-600 hover:text-neutral-900 dark:text-text-secondary dark:hover:text-text-primary">About</a>
+        <a href="#" class="text-neutral-600 hover:text-neutral-900 dark:text-text-secondary dark:hover:text-text-primary">Contact</a>
+        <button onclick="document.documentElement.classList.toggle('dark')" class="btn-golden text-xs">Toggle theme</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="layout-shell">
+      <span class="page-eyebrow">Since 2024</span>
+      <h1 class="page-title">Editorial Minimalism</h1>
+      <p class="page-lead">A design system built around warm neutrals, serif typography, and the belief that most personal websites are one gradient overlay away from being forgettable.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cards -->
+    <section class="section-spacing-md">
+      <div class="layout-shell">
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="card">
+            <span class="badge mb-4">Typography</span>
+            <h3 class="font-display text-xl font-semibold tracking-tight mb-2">Source Serif 4 + LXGW WenKai</h3>
+            <p class="text-sm text-neutral-500 dark:text-text-secondary leading-relaxed">Western editorial serif paired with a hand-drawn Chinese typeface. Body text at 1.03–1.12rem, line-height 1.9.</p>
+            <a href="#" class="editorial-action mt-4">Read more</a>
+          </article>
+          <article class="card">
+            <span class="badge mb-4">Color</span>
+            <h3 class="font-display text-xl font-semibold tracking-tight mb-2">Warm Grey + Coral</h3>
+            <p class="text-sm text-neutral-500 dark:text-text-secondary leading-relaxed">Neutral-50 (#faf9f5) to Neutral-900 (#141413). Brand-500 (#d97757) used sparingly — focus rings, links, underlines.</p>
+            <a href="#" class="editorial-action mt-4">Read more</a>
+          </article>
+          <article class="card">
+            <span class="badge mb-4">Motion</span>
+            <h3 class="font-display text-xl font-semibold tracking-tight mb-2">One Easing Curve</h3>
+            <p class="text-sm text-neutral-500 dark:text-text-secondary leading-relaxed">cubic-bezier(0.16, 1, 0.3, 1) everywhere. Animations respect prefers-reduced-motion. Ambient effects gated by device tier.</p>
+            <a href="#" class="editorial-action mt-4">Read more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial reading -->
+    <section class="section-spacing-md bg-neutral-100 dark:bg-bg-secondary">
+      <div class="layout-shell">
+        <article class="editorial-reading">
+          <h2>What this is</h2>
+          <p>This is excerpts from the design system that powers <a href="https://jonathanlye.com" class="link-underline">jonathanlye.com</a>. The palette comes from paper — warm off-white backgrounds, dark brown ink, and a coral accent that shows up just enough to guide you.</p>
+          <blockquote>
+            The best design systems are the ones you forget are there. You're reading this blockquote because the left border is 2px solid brand-500, and the background has a 5% coral tint. But you didn't notice until I pointed it out.
+          </blockquote>
+          <p>The reading width is capped at 46rem. Line height is 1.9. Paragraphs breathe at 1.1em margins. The font goes from 1.03rem to 1.12rem depending on viewport — subtle, but you feel it after 500 words.</p>
+          <p>Dark mode isn't inverted light mode. It's a separate palette: warm leather browns instead of cool slate greys. <strong>This</strong> is bold — it uses neutral-900 in light mode and text-primary in dark mode, both at font-weight 600.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Surface panel -->
+    <section class="section-spacing-md">
+      <div class="layout-shell">
+        <div class="surface-panel p-8 text-center">
+          <span class="page-eyebrow justify-center">surface-panel</span>
+          <h3 class="font-display text-2xl font-semibold tracking-tight mb-3">Glass without the cliche</h3>
+          <p class="text-sm text-neutral-500 dark:text-text-secondary max-w-lg mx-auto">Backdrop-filter: blur(2px). Border that subtly strengthens on hover. Light mode uses a warm off-white tint; dark mode uses a near-black with barely-there white border.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section class="section-spacing-md bg-neutral-100 dark:bg-bg-secondary">
+      <div class="layout-reading">
+        <form class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-neutral-700 dark:text-text-secondary mb-1">Email</label>
+            <input type="email" placeholder="you@example.com" class="editorial-input">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-neutral-700 dark:text-text-secondary mb-1">Message</label>
+            <input type="text" placeholder="What's on your mind?" class="editorial-input">
+          </div>
+          <div class="flex gap-3">
+            <button type="submit" class="btn-primary">Send</button>
+            <button type="button" class="btn-secondary">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-400 py-12">
+    <div class="layout-shell text-center text-xs">
+      <p class="editorial-meta justify-center">Editorial Minimalism · MIT License</p>
+      <p class="mt-2">Colors: brand-500 <span style="display:inline-block;width:12px;height:12px;background:#d97757;border-radius:2px;vertical-align:middle"></span> · neutral-50 <span style="display:inline-block;width:12px;height:12px;background:#faf9f5;border:1px solid rgba(255,255,255,0.1);border-radius:2px;vertical-align:middle"></span> · gold <span style="display:inline-block;width:12px;height:12px;background:#eda100;border-radius:2px;vertical-align:middle"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

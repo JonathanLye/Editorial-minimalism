@@ -1,0 +1,143 @@
+/* Editorial Minimalism — CSS custom properties.
+   No build step required. Drop this file in and use var(--editorial-*) anywhere. */
+
+:root {
+  /* ---- Brand: Coral ---- */
+  --editorial-brand-50: #fef5f0;
+  --editorial-brand-100: #fde8dd;
+  --editorial-brand-200: #f8cbb4;
+  --editorial-brand-300: #f0b8a0;
+  --editorial-brand-400: #e09478;
+  --editorial-brand-500: #d97757;
+  --editorial-brand-600: #c4624a;
+  --editorial-brand-700: #a8503b;
+  --editorial-brand-800: #8a3e2e;
+  --editorial-brand-900: #6b2f22;
+  --editorial-brand-950: #4a1f16;
+
+  /* ---- Gold (secondary) ---- */
+  --editorial-gold: #eda100;
+  --editorial-gold-light: #f5c040;
+  --editorial-gold-dark: #c88600;
+
+  /* ---- Neutral: Warm Grey ---- */
+  --editorial-neutral-50: #faf9f5;
+  --editorial-neutral-100: #f0eee6;
+  --editorial-neutral-200: #e8e6dc;
+  --editorial-neutral-300: #c2c0b6;
+  --editorial-neutral-400: #8a8780;
+  --editorial-neutral-500: #5e5d59;
+  --editorial-neutral-600: #3d3d3a;
+  --editorial-neutral-700: #30302e;
+  --editorial-neutral-800: #222220;
+  --editorial-neutral-900: #141413;
+
+  /* ---- Semantic ---- */
+  --editorial-success: #5F6F52;
+  --editorial-warning: #C4A77D;
+  --editorial-danger: #B85C38;
+  --editorial-info: #7C8B9A;
+
+  /* ---- Functional ---- */
+  --editorial-link: #141413;
+  --editorial-link-hover: #d97757;
+  --editorial-interactive: #d97757;
+  --editorial-interactive-hover: #c4624a;
+  --editorial-focus-ring: #d97757;
+  --editorial-selection-bg: rgba(204, 120, 92, 0.5);
+
+  /* ---- Surface ---- */
+  --editorial-surface-border-weak: rgba(194, 192, 182, 0.25);
+  --editorial-surface-border-strong: rgba(194, 192, 182, 0.45);
+  --editorial-surface-soft: rgba(240, 238, 230, 0.76);
+  --editorial-surface-soft-dark: rgba(255, 255, 255, 0.035);
+
+  /* ---- Dark Mode Surface Colors ---- */
+  --editorial-bg-primary: #1A1714;
+  --editorial-bg-secondary: #242019;
+  --editorial-bg-tertiary: #2E2820;
+  --editorial-bg-elevated: #383026;
+  --editorial-text-primary: #F5F1E8;
+  --editorial-text-secondary: #A89B85;
+  --editorial-text-tertiary: #6B5D4D;
+
+  /* ---- Typography: Fonts ---- */
+  --editorial-font-display: 'Source Serif 4', 'Noto Serif SC', Georgia, 'Times New Roman', serif;
+  --editorial-font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --editorial-font-sans: 'Geist Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --editorial-font-chinese: 'LXGW WenKai', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --editorial-font-body-zh: 'LXGW WenKai', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --editorial-font-mono: 'Geist Mono', 'Fira Code', Consolas, monospace;
+
+  /* ---- Typography: Sizes ---- */
+  --editorial-text-xs: 0.75rem;
+  --editorial-text-xs--line-height: 1.5;
+  --editorial-text-sm: 0.875rem;
+  --editorial-text-sm--line-height: 1.6;
+  --editorial-text-base: 1rem;
+  --editorial-text-base--line-height: 1.7;
+  --editorial-text-lg: 1.125rem;
+  --editorial-text-lg--line-height: 1.6;
+  --editorial-text-xl: 1.25rem;
+  --editorial-text-xl--line-height: 1.5;
+  --editorial-text-2xl: 1.5rem;
+  --editorial-text-2xl--line-height: 1.4;
+  --editorial-text-3xl: 1.875rem;
+  --editorial-text-3xl--line-height: 1.2;
+  --editorial-text-4xl: clamp(2rem, 1.5rem + 2.5vw, 3rem);
+  --editorial-text-4xl--line-height: 1.08;
+  --editorial-text-5xl: clamp(2.5rem, 2rem + 3vw, 4rem);
+  --editorial-text-5xl--line-height: 1;
+  --editorial-text-6xl: clamp(3rem, 2rem + 4vw, 5rem);
+  --editorial-text-6xl--line-height: 1;
+  --editorial-text-7xl: clamp(3.5rem, 2rem + 5vw, 6rem);
+  --editorial-text-7xl--line-height: 0.95;
+
+  /* ---- Spacing ---- */
+  --editorial-spacing-0_5: 0.125rem;
+  --editorial-spacing-1: 0.25rem;
+  --editorial-spacing-2: 0.5rem;
+  --editorial-spacing-3: 0.75rem;
+  --editorial-spacing-4: 1rem;
+  --editorial-spacing-6: 1.5rem;
+  --editorial-spacing-8: 2rem;
+  --editorial-spacing-12: 3rem;
+  --editorial-spacing-16: 4rem;
+  --editorial-spacing-20: 5rem;
+  --editorial-spacing-24: 6rem;
+
+  /* ---- Section Spacing ---- */
+  --editorial-space-section-sm: 4rem;
+  --editorial-space-section-md: 7rem;
+  --editorial-space-section-lg: 10rem;
+  --editorial-space-section-xl: 15rem;
+
+  /* ---- Border Radius ---- */
+  --editorial-radius-sm: 0.125rem;
+  --editorial-radius: 0.25rem;
+  --editorial-radius-md: 0.375rem;
+  --editorial-radius-lg: 0.5rem;
+  --editorial-radius-xl: 0.75rem;
+  --editorial-radius-2xl: 1rem;
+  --editorial-radius-3xl: 1.5rem;
+  --editorial-radius-full: 9999px;
+
+  /* ---- Box Shadow ---- */
+  --editorial-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+  --editorial-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06);
+  --editorial-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+  --editorial-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.06), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+
+  /* ---- Transition ---- */
+  --editorial-duration-150: 150ms;
+  --editorial-duration-200: 200ms;
+  --editorial-duration-300: 300ms;
+  --editorial-duration-600: 600ms;
+  --editorial-duration-1000: 1000ms;
+  --editorial-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --editorial-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Layout ---- */
+  --editorial-layout-shell-max: 80rem;
+  --editorial-layout-reading-max: 46rem;
+}

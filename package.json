@@ -1,0 +1,38 @@
+{
+  "name": "editorial-minimalism",
+  "version": "0.1.0",
+  "description": "Warm-toned, editorial-first design system for personal websites. Tailwind v4. CSS variables. Two themes.",
+  "license": "MIT",
+  "author": "JonathanLye",
+  "type": "module",
+  "main": "index.css",
+  "files": [
+    "index.css",
+    "tokens.css",
+    "tokens.json"
+  ],
+  "keywords": [
+    "tailwind",
+    "tailwindcss",
+    "design-system",
+    "css-variables",
+    "editorial",
+    "minimal"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonathanlye/editorial-minimalism.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jonathanlye/editorial-minimalism/issues"
+  },
+  "homepage": "https://github.com/jonathanlye/editorial-minimalism",
+  "peerDependencies": {
+    "tailwindcss": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": {
+      "optional": true
+    }
+  }
+}
