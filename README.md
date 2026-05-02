@@ -120,7 +120,7 @@ Most personal websites are too loud. Gradients, parallax, typewriter effects, cu
 - Animations that degrade gracefully
 - Dark mode that doesn't burn your eyes
 
-It started as the design system for [jonathanlye.com](https://jonathanlye.com). Works for any personal site, blog, or portfolio.
+It started as the design system for [bolimc.top](https://bolimc.top). Works for any personal site, blog, or portfolio.
 
 ---
 

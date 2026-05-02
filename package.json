@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Warm-toned, editorial-first design system for personal websites. Tailwind v4. CSS variables. Two themes.",
   "license": "MIT",
-  "author": "JonathanLye",
+  "author": "李俊宏 <feedback@bolimc.top>",
   "type": "module",
   "main": "index.css",
   "files": [
@@ -21,12 +21,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jonathanlye/editorial-minimalism.git"
+    "url": "git+https://github.com/JonathanLye/Editorial-minimalism.git"
   },
   "bugs": {
-    "url": "https://github.com/jonathanlye/editorial-minimalism/issues"
+    "url": "https://github.com/JonathanLye/Editorial-minimalism/issues"
   },
-  "homepage": "https://github.com/jonathanlye/editorial-minimalism",
+  "homepage": "https://bolimc.top",
   "peerDependencies": {
     "tailwindcss": "^4.0.0"
   },
